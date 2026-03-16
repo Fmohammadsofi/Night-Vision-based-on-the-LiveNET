@@ -85,6 +85,8 @@ python train.py \
     --lr         2e-4
 ```
 
+## Checkpoints 
+best checkpoint path is here- https://drive.google.com/file/d/1gk68k0yTdr-v5yYYRzu9zzFmosa_FtLj/view?usp=sharing
 Checkpoints → `checkpoints/`  
 TensorBoard logs → `logs/`  
 ```bash
